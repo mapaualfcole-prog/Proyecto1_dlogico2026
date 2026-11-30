@@ -1,0 +1,9 @@
+
+ // Reloj interno de 27 MHz
+IO_LOC "clk" 52;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+// Salida de reloj hacia los 74HC163
+// IOB8A - Pin 25
+IO_LOC "clk_externo" 25;
+IO_PORT "clk_externo" IO_TYPE=LVCMOS33 DRIVE=8;
