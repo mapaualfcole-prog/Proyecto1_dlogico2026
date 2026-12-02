@@ -1,0 +1,415 @@
+$date
+	Mon Nov 30 13:41:52 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_ruta_datos $end
+$var wire 12 ! vuelto [11:0] $end
+$var wire 1 " stock_disponible $end
+$var wire 2 # stock_c [1:0] $end
+$var wire 2 $ stock_b [1:0] $end
+$var wire 2 % stock_a [1:0] $end
+$var wire 2 & producto_reg [1:0] $end
+$var wire 12 ' precio_reg [11:0] $end
+$var wire 12 ( diferencia [11:0] $end
+$var wire 1 ) cubre_precio $end
+$var wire 12 * credito_reg [11:0] $end
+$var wire 3 + agotado [2:0] $end
+$var reg 1 , cargar_datos $end
+$var reg 1 - clk $end
+$var reg 1 . disminuir_stock $end
+$var reg 1 / guardar_vuelto $end
+$var reg 4 0 in_coins [3:0] $end
+$var reg 2 1 prod_sel [1:0] $end
+$var reg 1 2 reset $end
+$scope module dut $end
+$var wire 1 , cargar_datos $end
+$var wire 1 - clk $end
+$var wire 1 . disminuir_stock $end
+$var wire 1 / guardar_vuelto $end
+$var wire 4 3 in_coins [3:0] $end
+$var wire 2 4 prod_sel [1:0] $end
+$var wire 1 2 reset $end
+$var wire 12 5 vuelto [11:0] $end
+$var wire 1 " stock_disponible $end
+$var wire 2 6 stock_c [1:0] $end
+$var wire 2 7 stock_b [1:0] $end
+$var wire 2 8 stock_a [1:0] $end
+$var wire 2 9 producto_reg [1:0] $end
+$var wire 12 : precio_reg [11:0] $end
+$var wire 12 ; precio [11:0] $end
+$var wire 12 < monto [11:0] $end
+$var wire 12 = diferencia [11:0] $end
+$var wire 1 ) cubre_precio $end
+$var wire 12 > credito_reg [11:0] $end
+$var wire 3 ? agotado [2:0] $end
+$scope module u_inventario $end
+$var wire 1 - clk $end
+$var wire 1 . disminuir_stock $end
+$var wire 1 2 reset $end
+$var wire 2 @ producto [1:0] $end
+$var wire 3 A agotado [2:0] $end
+$var reg 2 B stock_a [1:0] $end
+$var reg 2 C stock_b [1:0] $end
+$var reg 2 D stock_c [1:0] $end
+$var reg 1 " stock_disponible $end
+$upscope $end
+$scope module u_monedas $end
+$var wire 4 E in_coins [3:0] $end
+$var wire 12 F monto [11:0] $end
+$upscope $end
+$scope module u_precios $end
+$var wire 2 G prod_sel [1:0] $end
+$var reg 12 H precio [11:0] $end
+$upscope $end
+$scope module u_registros $end
+$var wire 1 , cargar_datos $end
+$var wire 1 - clk $end
+$var wire 12 I monto [11:0] $end
+$var wire 12 J precio [11:0] $end
+$var wire 2 K prod_sel [1:0] $end
+$var wire 1 2 reset $end
+$var reg 12 L credito_reg [11:0] $end
+$var reg 12 M precio_reg [11:0] $end
+$var reg 2 N producto_reg [1:0] $end
+$upscope $end
+$scope module u_restador $end
+$var wire 12 O credito [11:0] $end
+$var wire 1 ) cubre_precio $end
+$var wire 12 P precio [11:0] $end
+$var wire 12 Q diferencia [11:0] $end
+$upscope $end
+$scope module u_vuelto $end
+$var wire 1 - clk $end
+$var wire 12 R diferencia [11:0] $end
+$var wire 1 / guardar_vuelto $end
+$var wire 1 2 reset $end
+$var reg 12 S vuelto [11:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx S
+bx R
+bx Q
+bx P
+bx O
+bx N
+bx M
+bx L
+b0 K
+b10010110 J
+b0 I
+b10010110 H
+b0 G
+b0 F
+b0 E
+bx D
+bx C
+bx B
+bx A
+bx @
+bx ?
+bx >
+bx =
+b0 <
+b10010110 ;
+bx :
+bx 9
+bx 8
+bx 7
+bx 6
+bx 5
+b0 4
+b0 3
+12
+b0 1
+b0 0
+0/
+0.
+0-
+0,
+bx +
+bx *
+x)
+bx (
+bx '
+bx &
+bx %
+bx $
+bx #
+0"
+bx !
+$end
+#10000
+1)
+b0 (
+b0 =
+b0 Q
+b0 R
+1"
+b0 *
+b0 >
+b0 L
+b0 O
+b0 '
+b0 :
+b0 M
+b0 P
+b0 &
+b0 9
+b0 @
+b0 N
+b0 !
+b0 5
+b0 S
+b11 #
+b11 6
+b11 D
+b11 $
+b11 7
+b11 C
+b0 +
+b0 ?
+b0 A
+b11 %
+b11 8
+b11 B
+1-
+#20000
+0-
+#30000
+1-
+#40000
+b110010000 ;
+b110010000 H
+b110010000 J
+1,
+b110010000 <
+b110010000 F
+b110010000 I
+b100 0
+b100 3
+b100 E
+b10 1
+b10 4
+b10 G
+b10 K
+02
+0-
+#50000
+b0 (
+b0 =
+b0 Q
+b0 R
+b110010000 *
+b110010000 >
+b110010000 L
+b110010000 O
+b110010000 '
+b110010000 :
+b110010000 M
+b110010000 P
+b10 &
+b10 9
+b10 @
+b10 N
+1-
+#60000
+0,
+0-
+#61000
+1.
+1/
+#70000
+b10 #
+b10 6
+b10 D
+1-
+#80000
+b10010110 ;
+b10010110 H
+b10010110 J
+1,
+b11001000 <
+b11001000 F
+b11001000 I
+b10 0
+b10 3
+b10 E
+b0 1
+b0 4
+b0 G
+b0 K
+0.
+0/
+0-
+#90000
+b110010 (
+b110010 =
+b110010 Q
+b110010 R
+b11001000 *
+b11001000 >
+b11001000 L
+b11001000 O
+b10010110 '
+b10010110 :
+b10010110 M
+b10010110 P
+b0 &
+b0 9
+b0 @
+b0 N
+1-
+#100000
+0,
+0-
+#101000
+1.
+1/
+#110000
+b10 %
+b10 8
+b10 B
+b110010 !
+b110010 5
+b110010 S
+1-
+#120000
+b110010000 ;
+b110010000 H
+b110010000 J
+1,
+b100101100 <
+b100101100 F
+b100101100 I
+b11 0
+b11 3
+b11 E
+b10 1
+b10 4
+b10 G
+b10 K
+0.
+0/
+0-
+#130000
+0)
+b111110011100 (
+b111110011100 =
+b111110011100 Q
+b111110011100 R
+b100101100 *
+b100101100 >
+b100101100 L
+b100101100 O
+b110010000 '
+b110010000 :
+b110010000 M
+b110010000 P
+b10 &
+b10 9
+b10 @
+b10 N
+1-
+#140000
+0,
+0-
+#141000
+b10010110 ;
+b10010110 H
+b10010110 J
+1,
+b11001000 <
+b11001000 F
+b11001000 I
+b10 0
+b10 3
+b10 E
+b0 1
+b0 4
+b0 G
+b0 K
+#150000
+1)
+b110010 (
+b110010 =
+b110010 Q
+b110010 R
+b11001000 *
+b11001000 >
+b11001000 L
+b11001000 O
+b10010110 '
+b10010110 :
+b10010110 M
+b10010110 P
+b0 &
+b0 9
+b0 @
+b0 N
+1-
+#160000
+1.
+0,
+0-
+#170000
+b1 %
+b1 8
+b1 B
+1-
+#180000
+0.
+0-
+#190000
+1-
+#200000
+1.
+0-
+#210000
+0"
+b1 +
+b1 ?
+b1 A
+b0 %
+b0 8
+b0 B
+1-
+#220000
+0.
+0-
+#230000
+1-
+#240000
+0-
+#250000
+1-
+#260000
+0-
+#270000
+1-
+#280000
+0-
+#290000
+1-
+#300000
+0-
+#310000
+1-
+#320000
+0-
+#330000
+1-
+#340000
+0-
+#341000

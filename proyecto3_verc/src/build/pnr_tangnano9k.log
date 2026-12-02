@@ -1,0 +1,468 @@
+Info: Series:GW1N-9C Device:GW1NR-9C Package:QFN88P Speed:C6/I5
+
+Info: Packing constants..
+Info: Packing Shadow RAM..
+Info: Packing GSR..
+Info: Packing IOs..
+Info: Packing diff IOs..
+Info: Packing IO logic..
+Info: Packing wide LUTs..
+Info: Packing LUT5s..
+Info: Packing LUT6s..
+Info: Packing LUT7s..
+Info: Packing LUT8s..
+Info: Packing ALUs..
+Info: Packing LUT-FFs..
+Info: Packing non-LUT FFs..
+Info: Packing PLLs..
+Info: Checksum: 0xeedda04f
+
+Info: Annotating ports with timing budgets for target frequency 27.00 MHz
+Info: Checksum: 0xeedda04f
+
+Info: Device utilisation:
+Info: 	                 VCC:     1/    1   100%
+Info: 	               SLICE:  1324/ 8640    15%
+Info: 	                 IOB:    28/  274    10%
+Info: 	                ODDR:     0/  274     0%
+Info: 	           MUX2_LUT5:   434/ 4320    10%
+Info: 	           MUX2_LUT6:   197/ 2160     9%
+Info: 	           MUX2_LUT7:    95/ 1080     8%
+Info: 	           MUX2_LUT8:    33/ 1056     3%
+Info: 	                 GND:     1/    1   100%
+Info: 	                RAMW:     0/  270     0%
+Info: 	                 GSR:     1/    1   100%
+Info: 	                 OSC:     0/    1     0%
+Info: 	                rPLL:     0/    2     0%
+
+Info: Placed 28 cells based on constraints.
+Info: Creating initial analytic placement for 487 cells, random placement wirelen = 16851.
+Info:     at initial placer iter 0, wirelen = 977
+Info:     at initial placer iter 1, wirelen = 858
+Info:     at initial placer iter 2, wirelen = 798
+Info:     at initial placer iter 3, wirelen = 761
+Info: Running main analytical placer, max placement attempts per cell = 558624.
+Info:     at iteration #1, type SLICE: wirelen solved = 842, spread = 2828, legal = 2853; time = 0.01s
+Info:     at iteration #1, type MUX2_LUT8: wirelen solved = 2883, spread = 3161, legal = 3281; time = 0.01s
+Info:     at iteration #1, type MUX2_LUT5: wirelen solved = 3248, spread = 3572, legal = 3580; time = 0.01s
+Info:     at iteration #1, type MUX2_LUT7: wirelen solved = 3490, spread = 3773, legal = 3807; time = 0.01s
+Info:     at iteration #1, type MUX2_LUT6: wirelen solved = 3791, spread = 3818, legal = 3838; time = 0.00s
+Info:     at iteration #1, type VCC: wirelen solved = 3838, spread = 3838, legal = 3838; time = 0.01s
+Info:     at iteration #1, type GND: wirelen solved = 3838, spread = 3838, legal = 3838; time = 0.00s
+Info:     at iteration #1, type GSR: wirelen solved = 3838, spread = 3838, legal = 3838; time = 0.00s
+Info:     at iteration #1, type ALL: wirelen solved = 892, spread = 3929, legal = 4065; time = 0.02s
+Info:     at iteration #2, type SLICE: wirelen solved = 2359, spread = 3727, legal = 3813; time = 0.01s
+Info:     at iteration #2, type MUX2_LUT8: wirelen solved = 3634, spread = 3656, legal = 3716; time = 0.01s
+Info:     at iteration #2, type MUX2_LUT5: wirelen solved = 3455, spread = 3679, legal = 3705; time = 0.01s
+Info:     at iteration #2, type MUX2_LUT7: wirelen solved = 3431, spread = 3614, legal = 3652; time = 0.01s
+Info:     at iteration #2, type MUX2_LUT6: wirelen solved = 3616, spread = 3627, legal = 3626; time = 0.01s
+Info:     at iteration #2, type VCC: wirelen solved = 3626, spread = 3626, legal = 3626; time = 0.00s
+Info:     at iteration #2, type GND: wirelen solved = 3626, spread = 3626, legal = 3626; time = 0.00s
+Info:     at iteration #2, type GSR: wirelen solved = 3626, spread = 3626, legal = 3626; time = 0.00s
+Info:     at iteration #2, type ALL: wirelen solved = 1035, spread = 3577, legal = 3789; time = 0.02s
+Info:     at iteration #3, type SLICE: wirelen solved = 2251, spread = 3714, legal = 3962; time = 0.01s
+Info:     at iteration #3, type MUX2_LUT8: wirelen solved = 3763, spread = 3796, legal = 3857; time = 0.00s
+Info:     at iteration #3, type MUX2_LUT5: wirelen solved = 3694, spread = 3794, legal = 3790; time = 0.00s
+Info:     at iteration #3, type MUX2_LUT7: wirelen solved = 3492, spread = 3707, legal = 3720; time = 0.00s
+Info:     at iteration #3, type MUX2_LUT6: wirelen solved = 3650, spread = 3665, legal = 3668; time = 0.02s
+Info:     at iteration #3, type VCC: wirelen solved = 3668, spread = 3668, legal = 3668; time = 0.00s
+Info:     at iteration #3, type GND: wirelen solved = 3668, spread = 3668, legal = 3668; time = 0.00s
+Info:     at iteration #3, type GSR: wirelen solved = 3668, spread = 3668, legal = 3668; time = 0.00s
+Info:     at iteration #3, type ALL: wirelen solved = 1123, spread = 3315, legal = 3599; time = 0.02s
+Info:     at iteration #4, type SLICE: wirelen solved = 2263, spread = 3391, legal = 3505; time = 0.01s
+Info:     at iteration #4, type MUX2_LUT8: wirelen solved = 3361, spread = 3439, legal = 3518; time = 0.01s
+Info:     at iteration #4, type MUX2_LUT5: wirelen solved = 3340, spread = 3557, legal = 3579; time = 0.01s
+Info:     at iteration #4, type MUX2_LUT7: wirelen solved = 3241, spread = 3425, legal = 3483; time = 0.01s
+Info:     at iteration #4, type MUX2_LUT6: wirelen solved = 3440, spread = 3456, legal = 3457; time = 0.00s
+Info:     at iteration #4, type VCC: wirelen solved = 3457, spread = 3457, legal = 3457; time = 0.00s
+Info:     at iteration #4, type GND: wirelen solved = 3457, spread = 3457, legal = 3457; time = 0.00s
+Info:     at iteration #4, type GSR: wirelen solved = 3457, spread = 3457, legal = 3457; time = 0.00s
+Info:     at iteration #4, type ALL: wirelen solved = 1231, spread = 3354, legal = 3519; time = 0.02s
+Info:     at iteration #5, type SLICE: wirelen solved = 2358, spread = 3299, legal = 3442; time = 0.01s
+Info:     at iteration #5, type MUX2_LUT8: wirelen solved = 3320, spread = 3353, legal = 3411; time = 0.01s
+Info:     at iteration #5, type MUX2_LUT5: wirelen solved = 3227, spread = 3445, legal = 3449; time = 0.01s
+Info:     at iteration #5, type MUX2_LUT7: wirelen solved = 3131, spread = 3326, legal = 3395; time = 0.01s
+Info:     at iteration #5, type MUX2_LUT6: wirelen solved = 3362, spread = 3379, legal = 3388; time = 0.01s
+Info:     at iteration #5, type VCC: wirelen solved = 3388, spread = 3388, legal = 3388; time = 0.00s
+Info:     at iteration #5, type GND: wirelen solved = 3388, spread = 3388, legal = 3388; time = 0.00s
+Info:     at iteration #5, type GSR: wirelen solved = 3388, spread = 3388, legal = 3388; time = 0.00s
+Info:     at iteration #5, type ALL: wirelen solved = 1258, spread = 3285, legal = 3490; time = 0.02s
+Info:     at iteration #6, type SLICE: wirelen solved = 2386, spread = 3194, legal = 3308; time = 0.01s
+Info:     at iteration #6, type MUX2_LUT8: wirelen solved = 3176, spread = 3241, legal = 3316; time = 0.01s
+Info:     at iteration #6, type MUX2_LUT5: wirelen solved = 3071, spread = 3263, legal = 3275; time = 0.01s
+Info:     at iteration #6, type MUX2_LUT7: wirelen solved = 3018, spread = 3173, legal = 3184; time = 0.00s
+Info:     at iteration #6, type MUX2_LUT6: wirelen solved = 3145, spread = 3148, legal = 3160; time = 0.01s
+Info:     at iteration #6, type VCC: wirelen solved = 3160, spread = 3160, legal = 3160; time = 0.00s
+Info:     at iteration #6, type GND: wirelen solved = 3160, spread = 3160, legal = 3160; time = 0.00s
+Info:     at iteration #6, type GSR: wirelen solved = 3160, spread = 3160, legal = 3160; time = 0.00s
+Info:     at iteration #6, type ALL: wirelen solved = 1312, spread = 3148, legal = 3354; time = 0.02s
+Info:     at iteration #7, type SLICE: wirelen solved = 2357, spread = 3203, legal = 3274; time = 0.01s
+Info:     at iteration #7, type MUX2_LUT8: wirelen solved = 3194, spread = 3209, legal = 3294; time = 0.01s
+Info:     at iteration #7, type MUX2_LUT5: wirelen solved = 3102, spread = 3299, legal = 3306; time = 0.00s
+Info:     at iteration #7, type MUX2_LUT7: wirelen solved = 3052, spread = 3247, legal = 3274; time = 0.01s
+Info:     at iteration #7, type MUX2_LUT6: wirelen solved = 3246, spread = 3265, legal = 3271; time = 0.01s
+Info:     at iteration #7, type VCC: wirelen solved = 3271, spread = 3271, legal = 3271; time = 0.00s
+Info:     at iteration #7, type GND: wirelen solved = 3271, spread = 3271, legal = 3271; time = 0.00s
+Info:     at iteration #7, type GSR: wirelen solved = 3271, spread = 3271, legal = 3271; time = 0.00s
+Info:     at iteration #7, type ALL: wirelen solved = 1406, spread = 3379, legal = 3437; time = 0.02s
+Info:     at iteration #8, type SLICE: wirelen solved = 2433, spread = 3236, legal = 3459; time = 0.01s
+Info:     at iteration #8, type MUX2_LUT8: wirelen solved = 3339, spread = 3351, legal = 3489; time = 0.01s
+Info:     at iteration #8, type MUX2_LUT5: wirelen solved = 3321, spread = 3542, legal = 3552; time = 0.01s
+Info:     at iteration #8, type MUX2_LUT7: wirelen solved = 3267, spread = 3442, legal = 3498; time = 0.01s
+Info:     at iteration #8, type MUX2_LUT6: wirelen solved = 3457, spread = 3479, legal = 3479; time = 0.01s
+Info:     at iteration #8, type VCC: wirelen solved = 3479, spread = 3479, legal = 3479; time = 0.00s
+Info:     at iteration #8, type GND: wirelen solved = 3479, spread = 3479, legal = 3479; time = 0.00s
+Info:     at iteration #8, type GSR: wirelen solved = 3479, spread = 3479, legal = 3479; time = 0.00s
+Info:     at iteration #8, type ALL: wirelen solved = 1485, spread = 3254, legal = 3560; time = 0.02s
+Info:     at iteration #9, type SLICE: wirelen solved = 2533, spread = 3277, legal = 3528; time = 0.01s
+Info:     at iteration #9, type MUX2_LUT8: wirelen solved = 3390, spread = 3416, legal = 3530; time = 0.01s
+Info:     at iteration #9, type MUX2_LUT5: wirelen solved = 3357, spread = 3589, legal = 3604; time = 0.01s
+Info:     at iteration #9, type MUX2_LUT7: wirelen solved = 3316, spread = 3516, legal = 3544; time = 0.01s
+Info:     at iteration #9, type MUX2_LUT6: wirelen solved = 3495, spread = 3551, legal = 3561; time = 0.01s
+Info:     at iteration #9, type VCC: wirelen solved = 3561, spread = 3561, legal = 3561; time = 0.00s
+Info:     at iteration #9, type GND: wirelen solved = 3561, spread = 3561, legal = 3561; time = 0.01s
+Info:     at iteration #9, type GSR: wirelen solved = 3561, spread = 3561, legal = 3561; time = 0.00s
+Info:     at iteration #9, type ALL: wirelen solved = 1491, spread = 3203, legal = 3315; time = 0.02s
+Info:     at iteration #10, type SLICE: wirelen solved = 2466, spread = 3288, legal = 3388; time = 0.01s
+Info:     at iteration #10, type MUX2_LUT8: wirelen solved = 3240, spread = 3358, legal = 3422; time = 0.01s
+Info:     at iteration #10, type MUX2_LUT5: wirelen solved = 3284, spread = 3576, legal = 3590; time = 0.01s
+Info:     at iteration #10, type MUX2_LUT7: wirelen solved = 3288, spread = 3491, legal = 3557; time = 0.01s
+Info:     at iteration #10, type MUX2_LUT6: wirelen solved = 3496, spread = 3562, legal = 3568; time = 0.00s
+Info:     at iteration #10, type VCC: wirelen solved = 3568, spread = 3568, legal = 3568; time = 0.00s
+Info:     at iteration #10, type GND: wirelen solved = 3568, spread = 3568, legal = 3568; time = 0.00s
+Info:     at iteration #10, type GSR: wirelen solved = 3568, spread = 3568, legal = 3568; time = 0.00s
+Info:     at iteration #10, type ALL: wirelen solved = 1525, spread = 3343, legal = 3534; time = 0.02s
+Info:     at iteration #11, type SLICE: wirelen solved = 2624, spread = 3331, legal = 3466; time = 0.01s
+Info:     at iteration #11, type MUX2_LUT8: wirelen solved = 3348, spread = 3399, legal = 3458; time = 0.01s
+Info:     at iteration #11, type MUX2_LUT5: wirelen solved = 3273, spread = 3534, legal = 3557; time = 0.01s
+Info:     at iteration #11, type MUX2_LUT7: wirelen solved = 3290, spread = 3495, legal = 3562; time = 0.01s
+Info:     at iteration #11, type MUX2_LUT6: wirelen solved = 3497, spread = 3512, legal = 3520; time = 0.00s
+Info:     at iteration #11, type VCC: wirelen solved = 3520, spread = 3520, legal = 3520; time = 0.01s
+Info:     at iteration #11, type GND: wirelen solved = 3520, spread = 3520, legal = 3520; time = 0.00s
+Info:     at iteration #11, type GSR: wirelen solved = 3520, spread = 3520, legal = 3520; time = 0.00s
+Info:     at iteration #11, type ALL: wirelen solved = 1602, spread = 3302, legal = 3474; time = 0.02s
+Info:     at iteration #12, type SLICE: wirelen solved = 2549, spread = 3301, legal = 3433; time = 0.01s
+Info:     at iteration #12, type MUX2_LUT8: wirelen solved = 3318, spread = 3365, legal = 3392; time = 0.01s
+Info:     at iteration #12, type MUX2_LUT5: wirelen solved = 3260, spread = 3506, legal = 3500; time = 0.01s
+Info:     at iteration #12, type MUX2_LUT7: wirelen solved = 3234, spread = 3477, legal = 3470; time = 0.01s
+Info:     at iteration #12, type MUX2_LUT6: wirelen solved = 3436, spread = 3471, legal = 3477; time = 0.01s
+Info:     at iteration #12, type VCC: wirelen solved = 3477, spread = 3477, legal = 3477; time = 0.00s
+Info:     at iteration #12, type GND: wirelen solved = 3477, spread = 3477, legal = 3477; time = 0.00s
+Info:     at iteration #12, type GSR: wirelen solved = 3477, spread = 3477, legal = 3477; time = 0.01s
+Info:     at iteration #12, type ALL: wirelen solved = 1725, spread = 3350, legal = 3503; time = 0.02s
+Info:     at iteration #13, type SLICE: wirelen solved = 2595, spread = 3428, legal = 3516; time = 0.01s
+Info:     at iteration #13, type MUX2_LUT8: wirelen solved = 3457, spread = 3512, legal = 3576; time = 0.01s
+Info:     at iteration #13, type MUX2_LUT5: wirelen solved = 3391, spread = 3675, legal = 3675; time = 0.01s
+Info:     at iteration #13, type MUX2_LUT7: wirelen solved = 3330, spread = 3599, legal = 3611; time = 0.01s
+Info:     at iteration #13, type MUX2_LUT6: wirelen solved = 3566, spread = 3620, legal = 3625; time = 0.00s
+Info:     at iteration #13, type VCC: wirelen solved = 3625, spread = 3625, legal = 3625; time = 0.00s
+Info:     at iteration #13, type GND: wirelen solved = 3625, spread = 3625, legal = 3625; time = 0.00s
+Info:     at iteration #13, type GSR: wirelen solved = 3625, spread = 3625, legal = 3625; time = 0.00s
+Info:     at iteration #13, type ALL: wirelen solved = 1764, spread = 3320, legal = 3515; time = 0.02s
+Info:     at iteration #14, type SLICE: wirelen solved = 2664, spread = 3263, legal = 3393; time = 0.01s
+Info:     at iteration #14, type MUX2_LUT8: wirelen solved = 3317, spread = 3362, legal = 3408; time = 0.01s
+Info:     at iteration #14, type MUX2_LUT5: wirelen solved = 3213, spread = 3422, legal = 3427; time = 0.01s
+Info:     at iteration #14, type MUX2_LUT7: wirelen solved = 3229, spread = 3496, legal = 3520; time = 0.01s
+Info:     at iteration #14, type MUX2_LUT6: wirelen solved = 3500, spread = 3536, legal = 3547; time = 0.01s
+Info:     at iteration #14, type VCC: wirelen solved = 3547, spread = 3547, legal = 3547; time = 0.01s
+Info:     at iteration #14, type GND: wirelen solved = 3547, spread = 3547, legal = 3547; time = 0.00s
+Info:     at iteration #14, type GSR: wirelen solved = 3547, spread = 3547, legal = 3547; time = 0.01s
+Info:     at iteration #14, type ALL: wirelen solved = 1882, spread = 3219, legal = 3374; time = 0.02s
+Info: HeAP Placer Time: 0.95s
+Info:   of which solving equations: 0.74s
+Info:   of which spreading cells: 0.05s
+Info:   of which strict legalisation: 0.07s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 945, wirelen = 3315
+Info:   at iteration #5: temp = 0.000000, timing cost = 565, wirelen = 2204
+Info:   at iteration #10: temp = 0.000000, timing cost = 590, wirelen = 1982
+Info:   at iteration #15: temp = 0.000000, timing cost = 515, wirelen = 1919
+Info:   at iteration #20: temp = 0.000000, timing cost = 495, wirelen = 1887
+Info:   at iteration #25: temp = 0.000000, timing cost = 499, wirelen = 1849
+Info:   at iteration #25: temp = 0.000000, timing cost = 498, wirelen = 1849 
+Info: SA placement time 1.63s
+
+Info: Max frequency for clock 'u_display.clk': 42.87 MHz (PASS at 27.00 MHz)
+
+Info: Max delay <async>               -> <async>              : 24.00 ns
+Info: Max delay <async>               -> posedge u_display.clk: 7.60 ns
+Info: Max delay posedge u_display.clk -> <async>              : 16.13 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 6 endpoint(s)
+Info:          + represents [1,6) endpoint(s)
+Info: [ 13037,  14195) |+
+Info: [ 14195,  15353) | 
+Info: [ 15353,  16511) |*+
+Info: [ 16511,  17669) |*+
+Info: [ 17669,  18827) |+
+Info: [ 18827,  19985) |****+
+Info: [ 19985,  21143) |**+
+Info: [ 21143,  22301) |****+
+Info: [ 22301,  23459) |******+
+Info: [ 23459,  24617) |********+
+Info: [ 24617,  25775) |*****+
+Info: [ 25775,  26933) |*****+
+Info: [ 26933,  28091) |******+
+Info: [ 28091,  29249) |**********+
+Info: [ 29249,  30407) |*****************+
+Info: [ 30407,  31565) |**************************************+
+Info: [ 31565,  32723) |**********************************+
+Info: [ 32723,  33881) |*******************************************+
+Info: [ 33881,  35039) |************************************************************ 
+Info: [ 35039,  36197) |**********************************************************+
+Info: Checksum: 0x2e64eb9e
+Info: Find global nets...
+Info: Routing globals...
+Info:   Route net u_display.clk, use clock #0.
+Info:   Net u_display.clk is routed.
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 4630 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |       91        908 |   91   908 |      3843|       0.34       0.34|
+Info:       2000 |      160       1839 |   69   931 |      3135|       0.12       0.46|
+Info:       3000 |      215       2784 |   55   945 |      2251|       0.10       0.56|
+Info:       4000 |      335       3664 |  120   880 |      1587|       1.30       1.87|
+Info:       5000 |      504       4495 |  169   831 |       961|       1.65       3.52|
+Info:       6000 |      718       5281 |  214   786 |       450|       1.19       4.70|
+Info:       7000 |      974       6025 |  256   744 |        61|       1.12       5.83|
+Info:       7083 |      994       6089 |   20    64 |         0|       0.10       5.93|
+Info: Routing complete.
+Info: Router1 time 5.93s
+Info: Checksum: 0x56f2e382
+
+Info: Critical path report for clock 'u_display.clk' (posedge -> posedge):
+Info: curr total
+Info:  0.5  0.5  Source u_ruta_datos.u_registros.producto_reg_DFFRE_Q_DFFLC.Q
+Info:  0.9  1.3    Net producto_reg[1] budget 36.579037 ns (27,11) -> (27,13)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT2_F_LC.B
+Info:                Defined in:
+Info:                  ../design/top_expendedora.sv:125.16-151.6
+Info:                  ../design/reg_datos_compra.sv:11.24-11.36
+Info:                  ../design/ruta_datos.sv:46.22-58.6
+Info:  1.1  2.4  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT2_F_LC.F
+Info:  0.3  2.8    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1 budget 5.618506 ns (27,13) -> (27,13)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_LC.I1
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:170.42-170.67
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:165.42-165.67
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:159.41-159.66
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:151.13-151.15
+Info:  0.2  3.0  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_LC.OF
+Info:  0.3  3.3    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1 budget 5.618506 ns (27,13) -> (27,13)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_LC.I1
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:170.42-170.67
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:165.42-165.67
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:157.13-157.15
+Info:  0.4  3.6  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_LC.OF
+Info:  0.3  4.0    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1 budget 5.618506 ns (27,13) -> (27,13)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_I0_MUX2_LUT7_O_LC.I1
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:170.42-170.67
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:163.13-163.15
+Info:  0.5  4.5  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_I0_MUX2_LUT7_O_LC.OF
+Info:  0.4  4.9    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_I0 budget 5.618506 ns (27,13) -> (26,13)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_LC.I0
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:169.9-169.11
+Info:  0.7  5.6  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_LC.OF
+Info:  0.9  6.5    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0[2] budget 5.618506 ns (26,13) -> (25,14)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1_LUT1_F_LC.A
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:130.20-130.21
+Info:  1.0  7.5  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1_LUT1_F_LC.F
+Info:  0.3  7.9    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1 budget 2.810003 ns (25,14) -> (25,14)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_LC.I1
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:171.43-171.68
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:164.41-164.66
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:158.41-158.66
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:151.13-151.15
+Info:  0.2  8.0  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_LC.OF
+Info:  0.3  8.4    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0 budget 2.810003 ns (25,14) -> (25,14)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_LC.I0
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:171.43-171.68
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:164.41-164.66
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:157.9-157.11
+Info:  0.4  8.7  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_LC.OF
+Info:  0.3  9.0    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0 budget 2.810003 ns (25,14) -> (25,14)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_LC.I0
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:171.43-171.68
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:163.9-163.11
+Info:  0.5  9.6  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_LC.OF
+Info:  0.3  9.9    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_O_MUX2_LUT8_O_I1 budget 2.810003 ns (25,14) -> (25,14)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_O_MUX2_LUT8_O_LC.I1
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:169.13-169.15
+Info:  0.7 10.6  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_O_MUX2_LUT8_O_LC.OF
+Info:  1.4 12.0    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_1_O[0] budget 2.810003 ns (25,14) -> (22,13)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_LC.A
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:130.20-130.21
+Info:  1.0 13.0  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_LC.F
+Info:  0.3 13.3    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0 budget 1.756815 ns (22,13) -> (22,13)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_LC.I0
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:171.43-171.68
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:164.41-164.66
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:158.41-158.66
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:151.9-151.11
+Info:  0.2 13.5  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_LC.OF
+Info:  0.3 13.8    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0 budget 1.756815 ns (22,13) -> (22,13)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_LC.I0
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:171.43-171.68
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:164.41-164.66
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:157.9-157.11
+Info:  0.4 14.2  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_LC.OF
+Info:  0.3 14.5    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0 budget 1.756815 ns (22,13) -> (22,13)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT8_O_I1_MUX2_LUT7_O_LC.I0
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:171.43-171.68
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:163.9-163.11
+Info:  0.5 15.0  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT8_O_I1_MUX2_LUT7_O_LC.OF
+Info:  0.3 15.4    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT8_O_I1 budget 1.756815 ns (22,13) -> (22,13)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT8_O_LC.I1
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:169.13-169.15
+Info:  0.7 16.1  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT8_O_LC.OF
+Info:  2.2 18.3    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F[4] budget 1.756815 ns (22,13) -> (23,8)
+Info:                Sink u_display.bcd_reg_DFFC_Q_9_DFFLC.A
+Info:  0.0 18.3  Setup u_display.bcd_reg_DFFC_Q_9_DFFLC.A
+Info: 8.9 ns logic, 9.4 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> '<async>':
+Info: curr total
+Info:  0.0  0.0  Source u_entradas.s1_raw_IBUF_O$iob.O
+Info: 14.4 14.4    Net u_entradas.s1_raw budget 37.037037 ns (1,0) -> (39,21)
+Info:                Sink u_entradas.u_start.DFF1_DFFR_Q_RESET_LUT1_F_LC.A
+Info:                Defined in:
+Info:                  ../design/top_expendedora.sv:77.7-93.6
+Info:                  ../design/DeBounce.sv:6.11-6.18
+Info:                  ../design/entradas_top.sv:51.27-56.6
+Info:  0.0 14.4  Setup u_entradas.u_start.DFF1_DFFR_Q_RESET_LUT1_F_LC.A
+Info: 0.0 ns logic, 14.4 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge u_display.clk':
+Info: curr total
+Info:  0.0  0.0  Source u_entradas.s2_raw_IBUF_O$iob.O
+Info:  4.8  4.8    Net u_entradas.s2_raw budget 37.037037 ns (0,4) -> (15,7)
+Info:                Sink u_entradas.u_restart.button_in_LUT1_F_LC.A
+Info:                Defined in:
+Info:                  ../design/top_expendedora.sv:77.7-93.6
+Info:                  ../design/entradas_top.sv:9.17-9.23
+Info:  0.0  4.8  Setup u_entradas.u_restart.button_in_LUT1_F_LC.A
+Info: 0.0 ns logic, 4.8 ns routing
+
+Info: Critical path report for cross-domain path 'posedge u_display.clk' -> '<async>':
+Info: curr total
+Info:  0.5  0.5  Source u_ruta_datos.u_registros.producto_reg_DFFRE_Q_1_DFFLC.Q
+Info:  1.3  1.7    Net producto_reg[0] budget 36.579037 ns (27,11) -> (27,8)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_1_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT2_F_LC.A
+Info:                Defined in:
+Info:                  ../design/top_expendedora.sv:125.16-151.6
+Info:                  ../design/reg_datos_compra.sv:11.24-11.36
+Info:                  ../design/ruta_datos.sv:46.22-58.6
+Info:  1.0  2.8  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_1_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT2_F_LC.F
+Info:  0.3  3.1    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_1_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1 budget 5.618506 ns (27,8) -> (27,8)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_1_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_LC.I1
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:170.42-170.67
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:165.42-165.67
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:159.41-159.66
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:151.13-151.15
+Info:  0.2  3.3  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_1_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_LC.OF
+Info:  0.3  3.6    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_1_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1 budget 5.618506 ns (27,8) -> (27,8)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_1_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_LC.I1
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:170.42-170.67
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:165.42-165.67
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:157.13-157.15
+Info:  0.4  4.0  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_1_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_LC.OF
+Info:  0.3  4.3    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_1_I0_MUX2_LUT7_O_I1 budget 5.618506 ns (27,8) -> (27,8)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_1_I0_MUX2_LUT7_O_LC.I1
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:170.42-170.67
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:163.13-163.15
+Info:  0.5  4.8  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_1_I0_MUX2_LUT7_O_LC.OF
+Info:  0.4  5.2    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_1_I0 budget 5.618506 ns (27,8) -> (26,8)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_1_LC.I0
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:169.9-169.11
+Info:  0.7  5.9  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0_MUX2_LUT8_O_1_LC.OF
+Info:  2.2  8.1    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_I0[0] budget 5.618506 ns (26,8) -> (22,6)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT1_F_LC.A
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:130.20-130.21
+Info:  1.0  9.1  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT1_F_LC.F
+Info:  0.3  9.5    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1 budget 2.810003 ns (22,6) -> (22,6)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_LC.I1
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:171.43-171.68
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:165.42-165.67
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:159.41-159.66
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:151.13-151.15
+Info:  0.2  9.6  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_LC.OF
+Info:  0.3 10.0    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1 budget 2.810003 ns (22,6) -> (22,6)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_LC.I1
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:171.43-171.68
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:165.42-165.67
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:157.13-157.15
+Info:  0.4 10.3  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_LC.OF
+Info:  0.3 10.6    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1 budget 2.810003 ns (22,6) -> (22,6)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_LC.I1
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:171.43-171.68
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:163.13-163.15
+Info:  0.5 11.2  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_O_MUX2_LUT8_O_I1_MUX2_LUT7_O_LC.OF
+Info:  0.3 11.5    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_O_MUX2_LUT8_O_I1 budget 2.810003 ns (22,6) -> (22,6)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_O_MUX2_LUT8_O_LC.I1
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:169.13-169.15
+Info:  0.7 12.2  Source u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_O_MUX2_LUT8_O_LC.OF
+Info:  1.2 13.4    Net u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT5_O_I0_LUT4_F_I0_MUX2_LUT7_S0_3_O[0] budget 2.810003 ns (22,6) -> (20,5)
+Info:                Sink u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT8_O_2_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_LC.A
+Info:                Defined in:
+Info:                  C:\Users\mapau\DLOGIC~1\OSS-CA~1\bin\../share/yosys/gowin/cells_map.v:130.20-130.21
+Info:  0.0 13.4  Setup u_display.bcd_reg_DFFC_Q_D_LUT4_F_I0_LUT4_I0_F_LUT4_I1_F_MUX2_LUT8_O_2_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F_LC.A
+Info: 6.1 ns logic, 7.4 ns routing
+
+Info: Max frequency for clock 'u_display.clk': 54.59 MHz (PASS at 27.00 MHz)
+
+Info: Max delay <async>               -> <async>              : 14.37 ns
+Info: Max delay <async>               -> posedge u_display.clk: 4.79 ns
+Info: Max delay posedge u_display.clk -> <async>              : 13.43 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 7 endpoint(s)
+Info:          + represents [1,7) endpoint(s)
+Info: [ 18717,  19611) |+
+Info: [ 19611,  20505) | 
+Info: [ 20505,  21399) | 
+Info: [ 21399,  22293) | 
+Info: [ 22293,  23187) |+
+Info: [ 23187,  24081) |*+
+Info: [ 24081,  24975) |***+
+Info: [ 24975,  25869) |****+
+Info: [ 25869,  26763) |******+
+Info: [ 26763,  27657) |*******+
+Info: [ 27657,  28551) |***+
+Info: [ 28551,  29445) |*******+
+Info: [ 29445,  30339) |********+
+Info: [ 30339,  31233) |******+
+Info: [ 31233,  32127) |*************+
+Info: [ 32127,  33021) |***************************+
+Info: [ 33021,  33915) |**********************************+
+Info: [ 33915,  34809) |********************************************+
+Info: [ 34809,  35703) |************************************************************ 
+Info: [ 35703,  36597) |*************************************+
+
+Info: Program finished normally.
